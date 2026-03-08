@@ -1,0 +1,2 @@
+treatment_id,customer_id,treatment_date,doctor,forehead,glabella,eye_area,chin,cheek,category,total_amount,next_visit,note,created_at
+T0001,C0001,2026-03-07,K,N,N,,,,보톡스,160000,2026-05-29,test,2026-03-07 18:47:11
